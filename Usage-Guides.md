@@ -1,5 +1,8 @@
 # Usage Guides
 
+> [!IMPORTANT]
+> Omnilib is currently undergoing a somewhat big update (v0.1.2) that introduces several new components. Documentation is still being updated, so things might be incomplete for now. Please be patient!
+
 ### OmniToast
 Create and display a fully customizable toast notification:
 ```java
