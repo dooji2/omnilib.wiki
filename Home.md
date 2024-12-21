@@ -1,5 +1,5 @@
 # Omnilib
-Omnilib is a framework for enhanced UI elements and customization, built for Minecraft Fabric 1.20.1, 1.20.4, 1.21, and 1.21.1. This wiki helps you understand how to use it in your mod.
+Omnilib is a framework for enhanced UI elements and customization, built for Minecraft Fabric 1.20.1, 1.20.4, 1.21, 1.21.1, 1.21.2 and 1.21.3. This wiki helps you understand how to use it in your mod.
 
 > [!NOTE]
 > Omnilib prioritizes backwards compatibility. Unless stated otherwise, updating to a newer version should always be safe.
