@@ -5,7 +5,7 @@ Omnilib is a framework for enhanced UI elements and customization, built for Min
 > Omnilib prioritizes backwards compatibility. Unless stated otherwise, updating to a newer version should always be safe.
 
 > [!IMPORTANT]
-> Omnilib is currently undergoing a somewhat big update (v0.1.2) that introduces several new components. Documentation is still being updated, so things might be incomplete for now. Please be patient!
+> Omnilib is currently undergoing a few major changes that introduce several new components or change old behavior. As of version 0.1.2, not all changes are implemented yet. Documentation is still being updated, so things might be incomplete for now. Please be patient!
 
 ## Features
 
