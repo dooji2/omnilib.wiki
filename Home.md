@@ -11,8 +11,9 @@ Omnilib is a framework for enhanced UI elements and customization, built for Min
 
 - **OmniToast**: Customizable toast notifications with optional textures and item icons.
 - **OmniTooltip**: Tooltips with custom icons, backgrounds, and multi-line text support.
-- **OmniText**: Text rendering with support for embedded icons and Markdown formatting.
+- **OmniText**: Text rendering with support for embedded icons.
 - **OmniPopup**: Dynamic, scrollable suggestion popups.
+- **OmniField**: Customizable text fields.
 
 > [!TIP]
 > For examples and detailed usage, check out the [Usage Guides](./Usage-Guides) page.
