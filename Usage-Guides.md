@@ -3,6 +3,9 @@
 > [!IMPORTANT]
 > Omnilib is currently undergoing a few major changes that introduce several new components or change old behavior. As of version 0.1.2, not all changes are implemented yet. Documentation is still being updated, so things might be incomplete for now. Please be patient!
 
+> [!NOTE]
+> This documentation is for Minecraft 1.21 / 1.21.1. It might be a bit different in other versions, but it should be pretty similar.
+
 ### OmniToast
 Create and display a fully customizable toast notification:
 ```java
