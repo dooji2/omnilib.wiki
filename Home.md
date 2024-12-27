@@ -2,6 +2,9 @@
 Omnilib is a framework for enhanced UI elements and customization, built for Minecraft Fabric 1.19.2, 1.20.1, 1.20.4, 1.21, 1.21.1, 1.21.2 and 1.21.3 (Forge and NeoForge support is coming to select versions!). This wiki helps you understand how to use it in your mod.
 
 > [!NOTE]
+> Forge support is being developed for 1.12.2 and 1.20.1. NeoForge support is being developed for 1.21 and 1.21.1. Completion date is unknown.
+
+> [!NOTE]
 > Omnilib prioritizes backwards compatibility. Unless stated otherwise, updating to a newer version should always be safe.
 
 > [!IMPORTANT]
