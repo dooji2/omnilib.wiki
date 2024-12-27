@@ -14,6 +14,7 @@ Omnilib is a framework for enhanced UI elements and customization, built for Min
 - **OmniText**: Text rendering with support for embedded icons.
 - **OmniPopup**: Dynamic, scrollable suggestion popups.
 - **OmniField**: Customizable text fields.
+- **OmniButton**: Customizable buttons.
 
 > [!TIP]
 > For examples and detailed usage, check out the [Usage Guides](./Usage-Guides) page.
