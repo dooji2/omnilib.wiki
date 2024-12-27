@@ -80,6 +80,57 @@ OmniText styledTextWithIcon = OmnilibClient.createOmniText(
 );
 ```
 
+### OmniButton
+Create a customizable OmniButton:
+
+**Text-Only OmniButton**
+```java
+OmniButton button = OmnilibClient.createOmniButton(
+    buttonX,
+    buttonY,
+    buttonWidth,
+    buttonHeight,
+    Text.of("Save"), // button label
+    0x80000000, // background color
+    0x80999999, // hover background color
+    0xFFFFFFFF, // text color
+    0xFFFFFF88, // hover text color
+    this::doSomething // action on button press
+);
+```
+Then just add the OmniButton to your screen with `addDrawableChild`.
+
+**Image-Only OmniButton**
+```java
+OmniButton button = OmnilibClient.createOmniButton(
+    buttonX,
+    buttonY,
+    buttonWidth,
+    buttonHeight,
+    Identifier.of("whatever", "a/cool/texture.png"), // texture
+    0x80000000, // background color
+    0x80999999, // hover background color
+    this::doSomething // action on button press
+);
+```
+Then just add the OmniButton to your screen with `addDrawableChild`.
+
+**Image-Only OmniButton w Hover Texture**
+```java
+OmniButton button = OmnilibClient.createOmniButton(
+    buttonX,
+    buttonY,
+    buttonWidth,
+    buttonHeight,
+    Identifier.of("whatever", "a/cool/texture.png"), // default state texture
+    Identifier.of("whatever", "a/cool/texture_hover.png"), // hover texture
+    0x80000000, // background color
+    0x80999999, // hover background color
+    this::doSomething // action on button press
+);
+```
+Then just add the OmniButton to your screen with `addDrawableChild`.
+
 ### OmniField
 Create an OmniField:
 ```java
