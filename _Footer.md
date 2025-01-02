@@ -1,2 +1,2 @@
 > [!CAUTION]
-> This wiki is currently still active, however it will soon be replaced by a custom wiki to improve the user experience.
+> As of January 3rd 2025, this wiki is deprecated. Consider joining the Discord server for help or wait for the new wiki to come out (which is pretty soon as it's almost ready!)
